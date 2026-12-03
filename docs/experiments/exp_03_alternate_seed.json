@@ -1,0 +1,27 @@
+{
+  "name": "exp_03_alternate_seed",
+  "seed": 20260999,
+  "sample_size": 240,
+  "headline_metric_name": "flipped_patients",
+  "headline_metric_value": 36,
+  "resolution_floor_pct": 0.42,
+  "uncomfortable_finding": "Accuracy rose +1.67% while 36 patients (15.0%) reversed risk tier (McNemar chi2=0.25).",
+  "details": {
+    "headline_metric_name": "flipped_patients",
+    "headline_metric_value": 36,
+    "uncomfortable_finding": "Accuracy rose +1.67% while 36 patients (15.0%) reversed risk tier (McNemar chi2=0.25).",
+    "flip_audit": {
+      "patients": 240,
+      "baseline_accuracy_pct": 85.0,
+      "candidate_accuracy_pct": 86.67,
+      "accuracy_delta_pct": 1.67,
+      "flipped_patients": 36,
+      "flip_rate_pct": 15.0,
+      "newly_correct": 20,
+      "newly_wrong": 16,
+      "mcnemar_chi2": 0.25,
+      "statistically_significant_95": false
+    },
+    "resolution_floor_pct": 0.42
+  }
+}
