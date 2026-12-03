@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feature-readmission-flip-audit"
+version = "1.0.0"
+description = "Paired model flip-matrix, McNemar test, and calibration-drift auditor"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Hanuma Venkata Vijay Kamal Konduri", email = "vijaykamalk@mycvcareer.com" }
+]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+feature-readmission-flip-audit = "feature_readmission_flip_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint.per-file-ignores]
+"tools/render_pages.py" = ["E501"]
